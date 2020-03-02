@@ -9,14 +9,14 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Team Members 
 
-* Ravi Teja Gajarla
-* Megha Godwal
-* Attender Pal Singh
-* Jalpa Ashara
-* Mizanur Rahman Murad
+* Megha Godwal: mg90740n@pace.edu
+* Jalpa Ashara: ja57884n@pace.edu
+* Attender Pal Singh: fa94822n@pace.edu
+* Ravi Teja Gajarla: rg49526n@pace.edu
+* Mizanur Rahman Murad: mm62060p@pace.edu
 
 # Deliverables
-## Presentation
+## Presentations
 
 * Presentation 1
 * Presentation 2
