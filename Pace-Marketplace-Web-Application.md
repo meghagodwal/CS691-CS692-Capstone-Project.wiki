@@ -34,8 +34,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Product backlog excel sheet
 
 # Sprints and Retrospective
-* Sprint 1
-* Sprint 2
+* [Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EerfmNyZAJxPmuZiO30OycMBUlZb619oj9hgMjD_CCdPoQ?e=dCq1Ah)
+* [Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EcPukAb6IfdFv9Y4jJR85xcB46fupiE7UTAMDMMvU18hcg?e=uTO5Ze)
 
 
 # Tools and Technology 
