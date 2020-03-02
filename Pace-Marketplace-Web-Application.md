@@ -45,7 +45,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 
 # Communication
-* Slack
+* Sharepoint
 * In-person meeting
 * In-class meeting
 
