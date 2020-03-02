@@ -1,0 +1,56 @@
+# Description
+
+                                         Welcome to Pace Marketplace!
+
+Pace Marketplace is an online place to buy and sell locally !! It's time to make the life of students easy by giving them a platform to buy and sell things with ease.
+
+This web application assures you of a great shopping experience where you can Buy and Sell from wide selection across categories. You can browse and search for your desired products by product name or category.
+Here you’ll find a wide selection of like-new products, from vintage clothes, antique furniture, used books, and retro games, to electronics! 
+
+# Team Members 
+
+* Ravi Teja Gajarla
+* Megha Godwal
+* Attender Pal Singh
+* Jalpa Ashara
+* Mizanur Rahman Murad
+
+# Deliverables
+## Presentation
+
+* Presentation 1
+* Presentation 2
+
+
+## Demo Videos
+
+* Video 1
+
+
+# Code
+* Link of source code
+
+# Product Backlog
+* Product backlog excel sheet
+
+# Sprints and Retrospective
+* Sprint 1
+* Sprint 2
+
+
+# Tools and Technology 
+* Python/Mulesoft
+* Reactjs/Angularjs
+* MySQL/Firebase
+
+
+# Communication
+* Slack
+* In-person meeting
+* In-class meeting
+
+
+
+
+
+
