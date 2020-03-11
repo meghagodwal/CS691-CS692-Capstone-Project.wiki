@@ -1,6 +1,6 @@
 # Pictures
 
-![](https://paceuniversity-my.sharepoint.com/:i:/g/personal/rg49526n_pace_edu/EbqrcErsqJ5OstEVlaUOgJ4Bwj7u8u7Ch5srAUrshkw2AA?e=sK1dfB)
+![](https://paceuniversity-my.sharepoint.com/personal/rg49526n_pace_edu/_layouts/15/onedrive.aspx?e=5%3A6c827e1835934f85afbe66f436b1bf48&at=9&FolderCTID=0x012000528F351292976A4AA3D29CC6F2059E15&id=%2Fpersonal%2Frg49526n%5Fpace%5Fedu%2FDocuments%2FProject%2FIMG%5F3938%2EJPG&parent=%2Fpersonal%2Frg49526n%5Fpace%5Fedu%2FDocuments%2FProject)
 
 
 # Description
