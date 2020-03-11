@@ -23,7 +23,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 ## Presentations
 
 * [Presentation 1](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBIbDLExQhS5yfMYEWWyWOrw?e=sjVaxV)
-*[Presentation 2](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
+* [Presentation 2](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
 
 
 ## Demo Videos
