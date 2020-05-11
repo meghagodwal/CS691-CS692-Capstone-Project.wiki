@@ -1,1 +1,1 @@
-image::image-2.JPG[picture]https://github.com/meghagodwal/Capstone-Project/wiki/Pace-Marketplace-Web-Application[Pace Marketplace - 2020 Capstone Project]
+https://github.com/meghagodwal/Capstone-Project/wiki/Pace-Marketplace-Web-Application[Pace Marketplace - 2020 Capstone Project]
