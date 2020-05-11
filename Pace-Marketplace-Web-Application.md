@@ -1,6 +1,6 @@
 # Pictures
 
-![](https://paceuniversity-my.sharepoint.com/:i:/g/personal/rg49526n_pace_edu/Ed8csuMkzMtPlw9rNsAUVXMB4wo0PObGVpw4fSHzviqn_g?e=Ud5bdb)
+![Picture](https://paceuniversity-my.sharepoint.com/:i:/g/personal/rg49526n_pace_edu/Ed8csuMkzMtPlw9rNsAUVXMBJUUVF2LtWriRWNnERm5pbQ)
 
 # Description
 
