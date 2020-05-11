@@ -1,5 +1,5 @@
 # Pictures
-
+![alt text](https://paceuniversity-my.sharepoint.com/:i:/g/personal/rg49526n_pace_edu/Ed8csuMkzMtPlw9rNsAUVXMBi3EuMbNbzryLIdhPtCh6ow?e=heJlcH/600/600)
 
 # Description
 
