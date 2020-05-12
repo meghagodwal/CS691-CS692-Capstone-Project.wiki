@@ -1,5 +1,5 @@
-# Pictures
-![alt text](https://paceuniversity-my.sharepoint.com/:i:/g/personal/rg49526n_pace_edu/Ed8csuMkzMtPlw9rNsAUVXMBi3EuMbNbzryLIdhPtCh6ow?e=heJlcH/300/200)
+# Picture
+![picture](https://github.com/meghagodwal/Capstone-Project/blob/master/Team2.png)
 
 # Description
 
