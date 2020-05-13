@@ -30,7 +30,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 # Retrospectives
 
 
-# User Stories
+# Test Cases
 
 
 # Demo Video
@@ -41,8 +41,6 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # User Manual
 
-
-# Source Code
 
 
 # Tools and Technology 
