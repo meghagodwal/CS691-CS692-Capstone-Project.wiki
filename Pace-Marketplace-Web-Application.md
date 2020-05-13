@@ -18,12 +18,6 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu
 * Ravi Teja Gajarla: rg49526n@pace.edu
 
-# Architecture and Design
-
-
-# User Manual
-
-
 
 # Presentations
 
@@ -41,6 +35,15 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
+
+# Technical Document
+
+
+# User Manual
+
+
+# Source Code
+
 
 # Tools and Technology 
 * Python
