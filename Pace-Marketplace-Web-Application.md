@@ -32,12 +32,13 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 [Retrospectives](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EUg5Nw9nUwJDuumNKOIhcjABSaEQ5r1RcMV7DL9DENR62Q?e=tffnh3)
 
 # Test Cases
-
+[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=p0i3US)
 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 
 # Technical Document
+[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYcKnwcAyzNLmCryWPGWVD0Bq2-Sv9MGUCmeLnCi6LI3Tg?e=pz7rEF)
 
 # Source Code
 [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
