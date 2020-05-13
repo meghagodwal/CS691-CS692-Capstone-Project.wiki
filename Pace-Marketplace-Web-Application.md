@@ -38,7 +38,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 
 # Technical Document
-[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYcKnwcAyzNLmCryWPGWVD0Bq2-Sv9MGUCmeLnCi6LI3Tg?e=pz7rEF)
+[Technical Document](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYcKnwcAyzNLmCryWPGWVD0Bq2-Sv9MGUCmeLnCi6LI3Tg?e=pz7rEF)
 
 # Source Code
 [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
