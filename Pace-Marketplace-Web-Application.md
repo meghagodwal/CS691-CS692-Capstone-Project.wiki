@@ -54,8 +54,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 
 # Communication
+* Zoom meeting
 * Sharepoint
-* In-person meeting
 * In-class meeting
 
 
