@@ -49,7 +49,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Tools and Technology 
 * Python
-* Angularjs/Reactjs
+* Angularjs
 * MySQL/Firebase
 
 
