@@ -27,8 +27,10 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 # Product Backlog
 [Product Backlog](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EZg9h2KtorhNlsxh8p6J_M0BCbpM7moRy4rJvdGmciBu8A?e=MIsLLs)
 
-# Sprint and Retrospective
+# Sprints and Retrospectives
 
+[Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EdoVpDeLxK1GtXwwJCInM84BSVMf8Rmrk4itufjdbkMntQ?e=7us9WH)
+[Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ESxm_WLOfD5LrC2EGjDw3_0B9ipp5-0kqIufeBUIQnJ4sw?e=doNP0D)
 
 # Test Cases
 [Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=p0i3US)
