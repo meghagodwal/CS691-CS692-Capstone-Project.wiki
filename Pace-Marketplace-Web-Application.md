@@ -18,14 +18,28 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu
 * Ravi Teja Gajarla: rg49526n@pace.edu
 
-# Deliverables
-## Presentations
+# Architecture and Design
+
+
+# User Manual
+
+
+
+# Presentations
 
 * [Presentation 1](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBIbDLExQhS5yfMYEWWyWOrw?e=sjVaxV)
 * [Presentation 2](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
 
+# Product Backlog
 
-## Demo Videos
+
+# Retrospectives
+
+
+# User Stories
+
+
+# Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 
 # Tools and Technology 
