@@ -5,7 +5,7 @@
 
                              Welcome to Pace Market Place!
 
-Pace Marketplace is an online place to buy and sell locally !! It's time to make the life of students easy by giving them a platform to buy and sell things with ease.
+Pace Market Place is an online place to buy and sell locally !! It's time to make the life of students easy by giving them a platform to buy and sell things with ease.
 
 This web application assures you of a great shopping experience where you can Buy and Sell from wide selection across categories. You can browse and view your desired products by product name or category.
 Here you’ll find a wide selection of like-new products, from vintage clothes, antique furniture, used books, and retro games, to electronics! 
