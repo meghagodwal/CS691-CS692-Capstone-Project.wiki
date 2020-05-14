@@ -39,8 +39,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 
-# Technical Document
-[Technical Document](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYcKnwcAyzNLmCryWPGWVD0Bq2-Sv9MGUCmeLnCi6LI3Tg?e=pz7rEF)
+# Technical Paper
+[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBQ9QbZsWAypiY40sN2HI1fw?e=Xk86y8)
 
 # Source Code
 * [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
@@ -48,7 +48,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # User Manual
 
-
+[User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUOTiQpWSFBHis2izyVRyT4Byht6WNJ9SSgWounZs6DhaA?e=ayqYU7)
 
 # Tools and Technology 
 * Python
