@@ -22,28 +22,28 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 # Presentations
 
 * [Presentation I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBIbDLExQhS5yfMYEWWyWOrw?e=sjVaxV)
-* [Presentation II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
-* [Presentation III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EUW5ejUs4vVLkApmqtf3ybUBOoPEHC1GcpAtIu5GvGHPEw?e=9OwUv8)
+* [Presentation II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkB4SSs5eSs_cv2N-YyaAHQNA?e=bKk3bS)
+* [Presentation III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EUW5ejUs4vVLkApmqtf3ybUBX8DfC4SVnmfetn3NdG6xSQ?e=SxW3c2)
 
 # Product Backlog
-[Product Backlog](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EUrW9stdXbRDmDhXeuXQRukBlTWeCLiAoRKL9TG0sFFePg?e=mUoixr)
+[Product Backlog](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EUrW9stdXbRDmDhXeuXQRukBU0RWcZ9PWTqZoXqn151r4A?e=kCuTOF)
 
 # Sprints and Retrospectives
 
-* [Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EdoVpDeLxK1GtXwwJCInM84BSVMf8Rmrk4itufjdbkMntQ?e=7us9WH)
-* [Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EQbPrkw8LNRJjXkWbzshe1QB4e2-Nk9HZNimE1lc8z87pw?e=NIVhup)
-* [Sprint III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EWy64Bblv6FPiCXRpUsofKcBd6yECyMSDEDBSfC44plYhg?e=9zhJzU)
-* [Sprint IV](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ETifN0_WQH5MqIdVyJ-AgtUBQdQgKszMh2s9Zhimm1veXg?e=0xonI5)
+* [Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EdoVpDeLxK1GtXwwJCInM84BO6oDXvtvdUFCUSII1wvDMw?e=SpgJCa)
+* [Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EQbPrkw8LNRJjXkWbzshe1QBt5Kz0Uxbq5qbkTLystYqHw?e=Xpg4X9)
+* [Sprint III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EWy64Bblv6FPiCXRpUsofKcBFmpbTpgnAlpQlYHPQX_zpw?e=V0S9mL)
+* [Sprint IV](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ETifN0_WQH5MqIdVyJ-AgtUB6kVLHqQ-A4DUBc60K2KAzQ?e=fQjowv)
 
 # Test Cases
-[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=p0i3US)
+[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYBMrMjlyOa2Q3DZ8IVc9e36A?e=b04AmS)
 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 * [Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
 
 # Technical Paper
-[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBQ9QbZsWAypiY40sN2HI1fw?e=Xk86y8)
+[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBepKKAtw8RLlINKnqTtSLoA?e=G4T6SD)
 
 # Source Code
 * [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
@@ -51,7 +51,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # User Manual
 
-[User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUBR0ZqLUiNHq8bi-q-o204Bj772HLHAncCbAZJp7UdNFg?e=wOKlar)
+[User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUBR0ZqLUiNHq8bi-q-o204BDTy_XR4v3v0boR0wvotgrw?e=fYyHGc)
 
 # Technologies Used 
 * Python
