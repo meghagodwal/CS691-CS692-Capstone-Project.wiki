@@ -51,7 +51,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 [User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUBR0ZqLUiNHq8bi-q-o204Bj772HLHAncCbAZJp7UdNFg?e=wOKlar)
 
-# Tools and Technology 
+# Technologies Used 
 * Python
 * Angularjs
 * MySQL/Firebase
