@@ -23,7 +23,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 * [Presentation I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBIbDLExQhS5yfMYEWWyWOrw?e=sjVaxV)
 * [Presentation II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
-* [Presentation III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EZxx5JS1DHhCklnPgAYutQkBbX5W2KH-Bj_3Q42A6uuqnw?e=nCbdQA)
+* [Presentation III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EUW5ejUs4vVLkApmqtf3ybUBOoPEHC1GcpAtIu5GvGHPEw?e=9OwUv8)
 
 # Product Backlog
 [Product Backlog](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EUrW9stdXbRDmDhXeuXQRukBlTWeCLiAoRKL9TG0sFFePg?e=mUoixr)
@@ -32,6 +32,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 * [Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EdoVpDeLxK1GtXwwJCInM84BSVMf8Rmrk4itufjdbkMntQ?e=7us9WH)
 * [Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EQbPrkw8LNRJjXkWbzshe1QB4e2-Nk9HZNimE1lc8z87pw?e=NIVhup)
+* [Sprint III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EWy64Bblv6FPiCXRpUsofKcBd6yECyMSDEDBSfC44plYhg?e=9zhJzU)
+* [Sprint IV](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ETifN0_WQH5MqIdVyJ-AgtUBQdQgKszMh2s9Zhimm1veXg?e=0xonI5)
 
 # Test Cases
 [Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=p0i3US)
