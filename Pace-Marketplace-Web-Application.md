@@ -56,7 +56,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Technologies Used 
 * Python
-* Angularjs
+* Angular
 * MySQL/Firebase
 
 
