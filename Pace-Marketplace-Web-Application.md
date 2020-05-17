@@ -12,11 +12,11 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Team Members 
 
-* Attender Pal Singh: fa94822n@pace.edu
-* Jalpa Ashara: ja57884n@pace.edu
-* Megha Godwal: mg90740n@pace.edu
-* Mizanur Rahman Murad: mm62060p@pace.edu
-* Ravi Teja Gajarla: rg49526n@pace.edu
+* Attender Pal Singh: fa94822n@pace.edu(Product Owner)
+* Jalpa Ashara: ja57884n@pace.edu(Full Stack Developer)
+* Megha Godwal: mg90740n@pace.edu(Scrum Master)
+* Mizanur Rahman Murad: mm62060p@pace.edu(Back End Developer)
+* Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
 
 # Presentations
