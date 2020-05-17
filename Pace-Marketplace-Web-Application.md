@@ -15,7 +15,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Attender Pal Singh: fa94822n@pace.edu(Product Owner)
 * Jalpa Ashara: ja57884n@pace.edu(Full Stack Developer)
 * Megha Godwal: mg90740n@pace.edu(Scrum Master)
-* Mizanur Rahman Murad: mm62060p@pace.edu(Business Analystb)
+* Mizanur Rahman Murad: mm62060p@pace.edu(Business Analyst)
 * Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
 
