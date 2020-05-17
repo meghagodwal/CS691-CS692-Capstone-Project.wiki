@@ -41,7 +41,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 * [Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
-* [Final Presentation](https://paceuniversity-my.sharepoint.com/:v:/g/personal/rg49526n_pace_edu/ER8zV-eh8KxIpShWjIZuxEcBn2cMH5pRMe3zv4Rj59oL0Q?e=DwFyAo)
+* [Final Presentation](https://paceuniversity-my.sharepoint.com/:v:/g/personal/rg49526n_pace_edu/ER8zV-eh8KxIpShWjIZuxEcBn2cMH5pRMe3zv4Rj59oL0Q?e=ZM3YWw)
 
 # Technical Paper
 [Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBepKKAtw8RLlINKnqTtSLoA?e=G4T6SD)
