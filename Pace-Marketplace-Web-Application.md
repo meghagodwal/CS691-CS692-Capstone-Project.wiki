@@ -36,8 +36,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Sprint IV](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ETifN0_WQH5MqIdVyJ-AgtUB6kVLHqQ-A4DUBc60K2KAzQ?e=fQjowv)
 
 # Test Cases
-[Test Cases new](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=eBcaYx)
-[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYBMrMjlyOa2Q3DZ8IVc9e36A?e=b04AmS)
+[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=eBcaYx)
 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
