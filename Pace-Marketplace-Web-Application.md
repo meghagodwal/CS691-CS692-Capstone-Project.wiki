@@ -37,6 +37,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Test Cases
 [Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYB21ZAFLaxvG6pDGmauVdm4A?e=eBcaYx)
+<br>
+[Test Cases G-Drive link](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
 
 # Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
