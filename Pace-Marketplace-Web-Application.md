@@ -54,7 +54,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # User Manual
 
-[User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUBR0ZqLUiNHq8bi-q-o204BDTy_XR4v3v0boR0wvotgrw?e=fYyHGc)
+[User Manual](https://drive.google.com/file/d/16gp5e5Ko_jizw1MuqP8amXzj-2uWuHCx/view?usp=sharing)
 
 # Technologies Used 
 * Python
