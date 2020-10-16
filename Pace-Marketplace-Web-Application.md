@@ -3,7 +3,7 @@
 
 # Description
 
-                             Welcome to Pace Market Place!
+                                                       Welcome to Pace Market Place!
 
 Pace Market Place is an online place to buy and sell locally !! It's time to make the life of students easy by giving them a platform to buy and sell things with ease.
 
