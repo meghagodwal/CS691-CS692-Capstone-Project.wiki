@@ -18,7 +18,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu(QA Analyst)
 * Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
-# Presentation For CS692
+# Presentations For CS692
 * [Presentation I](https://drive.google.com/drive/folders/1baW8u3jZ-SiQDQ0IA29wL2d_-7W2Gqc6)
 
 # Presentations For CS691
@@ -28,25 +28,25 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Presentation III](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
 
 # Product Backlog
-[Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
+[CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
 
 # Sprints and Retrospectives
 
-* [Sprint I](https://drive.google.com/file/d/10c6mOnYbGRHaor6T8GrakNagBV75QC3W/view?usp=sharing)
-* [Sprint II](https://drive.google.com/file/d/1y8R0ens74jWbx_umcWhNa4K7Kc8xYPZg/view?usp=sharing)
-* [Sprint III](https://drive.google.com/file/d/1ziQiUw3dGIgz3RYGMiKfn_ft3vy03Bnn/view?usp=sharing)
-* [Sprint IV](https://drive.google.com/file/d/1DsNbUCy6jbANxBaMk1uhkrKXWpRGOhLU/view?usp=sharing)
+* [CS691 Sprint I](https://drive.google.com/file/d/10c6mOnYbGRHaor6T8GrakNagBV75QC3W/view?usp=sharing)
+* [CS691 Sprint II](https://drive.google.com/file/d/1y8R0ens74jWbx_umcWhNa4K7Kc8xYPZg/view?usp=sharing)
+* [CS691 Sprint III](https://drive.google.com/file/d/1ziQiUw3dGIgz3RYGMiKfn_ft3vy03Bnn/view?usp=sharing)
+* [CS691 Sprint IV](https://drive.google.com/file/d/1DsNbUCy6jbANxBaMk1uhkrKXWpRGOhLU/view?usp=sharing)
 
 # Test Cases   
-[Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
+[CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
 
 # Demo Video
-* [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
-* [Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
-* [Final Presentation](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
+* [CS691 Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
+* [CS691 Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
+* [CS691 Final Presentation](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
 
 # Technical Paper
-[Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
+[CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
 
 # Source Code
 * [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
