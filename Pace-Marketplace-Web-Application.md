@@ -18,8 +18,10 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu(QA Analyst)
 * Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
+# Presentation For CS692
+* [Presentation I](https://drive.google.com/drive/folders/1baW8u3jZ-SiQDQ0IA29wL2d_-7W2Gqc6)
 
-# Presentations
+# Presentations For CS691
 
 * [Presentation I](https://drive.google.com/file/d/1auA1dWs2ogbpAo-pTDCQkc_zsMSBPt3w/view?usp=sharing)
 * [Presentation II](https://drive.google.com/file/d/1GbxuU7nAHIRXtcDwvkKYoACjyNjaH2OM/view?usp=sharing)
