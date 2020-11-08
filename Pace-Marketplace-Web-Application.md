@@ -19,7 +19,9 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
 # Presentations For CS692
-* [Presentation I](https://drive.google.com/drive/folders/1baW8u3jZ-SiQDQ0IA29wL2d_-7W2Gqc6)
+* [Presentation I](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
+* [Presentation II](https://drive.google.com/file/d/1fB36GtjqHy1UM37W1Hv3UWHv9wEefmG1/view?usp=sharing)
+* [Presentation III](https://drive.google.com/file/d/1W0lt-o2hORucfzSq1mf9regzcK-VuLQv/view?usp=sharing)
 
 # Presentations For CS691
 
