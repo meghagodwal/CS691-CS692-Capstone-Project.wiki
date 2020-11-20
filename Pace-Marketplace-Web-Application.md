@@ -20,8 +20,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Presentations For CS692
 * [Presentation I](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
-* [Presentation II](https://drive.google.com/file/d/1SQ5WWAYcWLFJ4dubxknfypZn7jNhRUhk/view?usp=sharing)
-* [Presentation III](https://drive.google.com/file/d/19hVOxRQyHaMzYZYkEvjMhli0ldMHjJRC/view?usp=sharing)
+* [Presentation II](https://drive.google.com/file/d/18h5zGiVvKHzQNFJsHineNASVGfayPTxC/view?usp=sharing)
+* [Presentation III](https://drive.google.com/file/d/1sObw41fUXTfhzP5i3e-V7OvPSVqYnTeC/view?usp=sharing)
 
 # Presentations For CS691
 
