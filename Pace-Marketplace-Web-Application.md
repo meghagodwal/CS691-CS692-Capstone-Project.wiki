@@ -31,6 +31,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Product Backlog
 [CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
+[CS692 Product Backlog](https://drive.google.com/file/d/1laE-nG7TacdVRPPzb5ygkFATBMEilJMg/view?usp=sharing)
 
 # Sprints and Retrospectives
 
@@ -43,7 +44,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS692 Sprint VII](https://drive.google.com/file/d/1K2fvjcrwriJo9WFEd-j4nT88mtxmbHNp/view?usp=sharing)
 
 # Test Cases   
-[CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
+* [CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
 
 # Demo Video
 * [CS691 Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
@@ -51,7 +52,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS691 Final Presentation](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
 
 # Technical Paper
-[CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
+* [CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
 
 # Source Code
 * [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
