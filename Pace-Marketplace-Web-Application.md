@@ -30,8 +30,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Presentation III](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
 
 # Product Backlog
-[CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
-[CS692 Product Backlog](https://drive.google.com/file/d/1laE-nG7TacdVRPPzb5ygkFATBMEilJMg/view?usp=sharing)
+* [CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
+* [CS692 Product Backlog](https://drive.google.com/file/d/1laE-nG7TacdVRPPzb5ygkFATBMEilJMg/view?usp=sharing)
 
 # Sprints and Retrospectives
 
