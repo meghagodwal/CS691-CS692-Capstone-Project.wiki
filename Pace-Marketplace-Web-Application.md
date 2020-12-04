@@ -29,6 +29,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Presentation I](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
 * [Presentation II](https://drive.google.com/file/d/18h5zGiVvKHzQNFJsHineNASVGfayPTxC/view?usp=sharing)
 * [Presentation III](https://drive.google.com/file/d/1sObw41fUXTfhzP5i3e-V7OvPSVqYnTeC/view?usp=sharing)
+* [Presentation IV](https://drive.google.com/file/d/1zWQu7Tn6TBwNy9cAd2EP3gVOg-l8ZsTd/view?usp=sharing)
 
 # Product Backlog
 * [CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
@@ -45,7 +46,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS692 Sprint VII](https://drive.google.com/file/d/1K2fvjcrwriJo9WFEd-j4nT88mtxmbHNp/view?usp=sharing)
 
 # Test Cases   
-* [CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing) 
+* [CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing)
+* [CS692 Test Cases](https://drive.google.com/file/d/1BQLQ1dCNNfC3_U3Na_QIYHrLmEL_L7S7/view?usp=sharing) 
 
 # Demo Video
 * [CS691 Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
