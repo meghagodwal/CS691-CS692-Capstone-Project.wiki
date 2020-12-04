@@ -18,16 +18,17 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu(QA Analyst)
 * Ravi Teja Gajarla: rg49526n@pace.edu(Full Stack Developer)
 
-# Presentations For CS692
-* [Presentation I](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
-* [Presentation II](https://drive.google.com/file/d/18h5zGiVvKHzQNFJsHineNASVGfayPTxC/view?usp=sharing)
-* [Presentation III](https://drive.google.com/file/d/1sObw41fUXTfhzP5i3e-V7OvPSVqYnTeC/view?usp=sharing)
 
 # Presentations For CS691
 
 * [Presentation I](https://drive.google.com/file/d/1auA1dWs2ogbpAo-pTDCQkc_zsMSBPt3w/view?usp=sharing)
 * [Presentation II](https://drive.google.com/file/d/1GbxuU7nAHIRXtcDwvkKYoACjyNjaH2OM/view?usp=sharing)
 * [Presentation III](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
+
+# Presentations For CS692
+* [Presentation I](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
+* [Presentation II](https://drive.google.com/file/d/18h5zGiVvKHzQNFJsHineNASVGfayPTxC/view?usp=sharing)
+* [Presentation III](https://drive.google.com/file/d/1sObw41fUXTfhzP5i3e-V7OvPSVqYnTeC/view?usp=sharing)
 
 # Product Backlog
 * [CS691 Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
