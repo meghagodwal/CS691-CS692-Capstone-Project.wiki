@@ -44,6 +44,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS692 Sprint V](https://drive.google.com/file/d/1775WAW9sKTgvE93KGay71i-8iGkKlBP5/view?usp=sharing)
 * [CS692 Sprint VI](https://drive.google.com/file/d/1y4VGPOEOED9N_HRn86dbrqOGpt7qqGxN/view?usp=sharing)
 * [CS692 Sprint VII](https://drive.google.com/file/d/1K2fvjcrwriJo9WFEd-j4nT88mtxmbHNp/view?usp=sharing)
+* [CS692 sprint VIII](https://drive.google.com/file/d/1QmxNnxn135Cy1KaIiQ1vjTs3JPfUOY21/view?usp=sharing)
 
 # Test Cases   
 * [CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing)
