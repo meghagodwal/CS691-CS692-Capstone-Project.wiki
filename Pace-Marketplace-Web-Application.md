@@ -57,6 +57,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Technical Paper
 * [CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
+* [CS692 Technical Paper](https://drive.google.com/file/d/1CYjFLlbdTcOv3CVLnSPTAhr19UCJ4pfH/view?usp=sharing)
 
 # Source Code
 * [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
@@ -64,7 +65,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # User Manual
 
-[User Manual](https://drive.google.com/file/d/1C6aPB-v1dwd3goHg2HfyXTu3aS-oI4zj/view?usp=sharing)
+* [CS691 User Manual](https://drive.google.com/file/d/1C6aPB-v1dwd3goHg2HfyXTu3aS-oI4zj/view?usp=sharing)
+* [CS692 User Manual](https://drive.google.com/file/d/1iTHlO0J6ofKqVsZemPEI6de9e986mDbn/view?usp=sharing)
 
 # Technologies Used 
 * Python
