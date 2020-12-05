@@ -56,9 +56,13 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS692 Test Cases](https://drive.google.com/file/d/1BQLQ1dCNNfC3_U3Na_QIYHrLmEL_L7S7/view?usp=sharing) 
 
 # Demo Video
+### CS691
 * [CS691 Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
 * [CS691 Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
 * [CS691 Final Presentation](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
+
+### CS692
+* [CS692 Final Project Demo](https://www.youtube.com/watch?v=6ysT81GRyLI)
 
 # Technical Paper
 * [CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
