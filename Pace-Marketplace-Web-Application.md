@@ -63,6 +63,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 ### CS692
 * [CS692 Final Project Demo](https://www.youtube.com/watch?v=6ysT81GRyLI)
+* [CS692 Final Presentation Video](https://www.youtube.com/watch?v=ziCbrFHiGgc)
 
 # Technical Paper
 * [CS691 Technical Paper](https://drive.google.com/file/d/11h6FE2Uxz3l8jSuf1Dt5ceic8wH3Akh0/view?usp=sharing)
