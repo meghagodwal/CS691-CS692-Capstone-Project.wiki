@@ -39,15 +39,17 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [CS692 Product Backlog](https://drive.google.com/file/d/1laE-nG7TacdVRPPzb5ygkFATBMEilJMg/view?usp=sharing)
 
 # Sprints and Retrospectives
-
+### CS691
 * [CS691 Sprint I](https://drive.google.com/file/d/10c6mOnYbGRHaor6T8GrakNagBV75QC3W/view?usp=sharing)
 * [CS691 Sprint II](https://drive.google.com/file/d/1y8R0ens74jWbx_umcWhNa4K7Kc8xYPZg/view?usp=sharing)
 * [CS691 Sprint III](https://drive.google.com/file/d/1ziQiUw3dGIgz3RYGMiKfn_ft3vy03Bnn/view?usp=sharing)
 * [CS691 Sprint IV](https://drive.google.com/file/d/1DsNbUCy6jbANxBaMk1uhkrKXWpRGOhLU/view?usp=sharing)
-* [CS692 Sprint V](https://drive.google.com/file/d/1775WAW9sKTgvE93KGay71i-8iGkKlBP5/view?usp=sharing)
-* [CS692 Sprint VI](https://drive.google.com/file/d/1y4VGPOEOED9N_HRn86dbrqOGpt7qqGxN/view?usp=sharing)
-* [CS692 Sprint VII](https://drive.google.com/file/d/1K2fvjcrwriJo9WFEd-j4nT88mtxmbHNp/view?usp=sharing)
-* [CS692 sprint VIII](https://drive.google.com/file/d/1QmxNnxn135Cy1KaIiQ1vjTs3JPfUOY21/view?usp=sharing)
+
+### CS692
+* [CS692 Sprint I](https://drive.google.com/file/d/1775WAW9sKTgvE93KGay71i-8iGkKlBP5/view?usp=sharing)
+* [CS692 Sprint II](https://drive.google.com/file/d/1y4VGPOEOED9N_HRn86dbrqOGpt7qqGxN/view?usp=sharing)
+* [CS692 Sprint III](https://drive.google.com/file/d/1K2fvjcrwriJo9WFEd-j4nT88mtxmbHNp/view?usp=sharing)
+* [CS692 sprint IV](https://drive.google.com/file/d/1QmxNnxn135Cy1KaIiQ1vjTs3JPfUOY21/view?usp=sharing)
 
 # Test Cases   
 * [CS691 Test Cases](https://drive.google.com/file/d/1FeE9q9n5z3MiqbFMk__rTd7d52YVoVvi/view?usp=sharing)
